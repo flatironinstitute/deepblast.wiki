@@ -1,8 +1,6 @@
 # Tutorial
 
-## Searching proteins
-
-## Aligning proteins
+- [Aligning proteins](https://github.com/flatironinstitute/deepblast/wiki/Aligning-proteins)
 
 
 # Pretraining
