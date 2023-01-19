@@ -1,7 +1,13 @@
 # Tutorial
 
-# Basics
+## Searching proteins
 
-# Search
+## Aligning proteins
 
-# Alignment
+
+# Pretraining
+
+## Training TM-vec
+
+## Training DeepBLAST
+
