@@ -30,7 +30,6 @@ As another note, the `load_model` function as an option to allow to specify what
 Once the model is loaded, we can test out DeepBLAST by structurally aligning two proteins using only their sequences
 
 ```python
-from deepblast.dataset.utils import states2alignment
 x = 'IGKEEIQQRLAQFVDHWKELKQLAAARGQRLEESLEYQQFVANVEEEEAWINEKMTLVASED'
 y = 'QQNKELNFKLREKQNEIFELKKIAETLRSKLEKYVDITKKLEDQNLNLQIKISDLEKKLSDA'
 # obtains alignment string specifying structural superposition
@@ -39,6 +38,7 @@ pred_alignment = model.align(x, y)
 The resulting alignment specifies which residues are aligned.  `:` indicates matches, `1` indicates residues matched to sequence 1 (aka insertions) and `2` indicates residues matched to sequence 2 (aka deletions). To make this more human readable, we can directly visualize the alignment.
 
 ```python  
+from deepblast.dataset.utils import states2alignment
 # converts alignment string into a human readable alignment
 x_aligned, y_aligned = states2alignment(pred_alignment, x, y)
 print(x_aligned)
