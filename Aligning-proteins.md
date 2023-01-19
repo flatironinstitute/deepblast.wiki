@@ -39,7 +39,6 @@ The resulting alignment specifies which residues are aligned.  `:` indicates mat
 
 ```python  
 from deepblast.dataset.utils import states2alignment
-# converts alignment string into a human readable alignment
 x_aligned, y_aligned = states2alignment(pred_alignment, x, y)
 print(x_aligned)
 print(pred_alignment)
