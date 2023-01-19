@@ -5,7 +5,7 @@
 
 # Pretraining
 
-## Training TM-vec
+## Training TM-Vec
 
 ## Training DeepBLAST
 
