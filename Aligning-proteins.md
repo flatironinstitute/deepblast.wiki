@@ -29,7 +29,7 @@ As another note, the `load_model` function as an option to allow to specify what
 
 Once the model is loaded, we can test out DeepBLAST by structurally aligning two proteins using only their sequences
 
-``python
+```python
 from deepblast.dataset.utils import states2alignment
 x = 'IGKEEIQQRLAQFVDHWKELKQLAAARGQRLEESLEYQQFVANVEEEEAWINEKMTLVASED'
 y = 'QQNKELNFKLREKQNEIFELKKIAETLRSKLEKYVDITKKLEDQNLNLQIKISDLEKKLSDA'
