@@ -1,3 +1,5 @@
+# [Installation](https://github.com/flatironinstitute/deepblast/wiki/Installation)
+
 # Python Tutorial
 
 - [Aligning proteins](https://github.com/flatironinstitute/deepblast/wiki/Aligning-proteins)
