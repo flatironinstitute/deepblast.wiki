@@ -3,9 +3,8 @@
 - [Aligning proteins](https://github.com/flatironinstitute/deepblast/wiki/Aligning-proteins)
 
 
-# Pretraining
+# Command Line Tutorial
 
-## Training TM-Vec
-
-## Training DeepBLAST
+- Building the TMvec search database
+- Searching and aligning evolutionary divergent proteins
 
