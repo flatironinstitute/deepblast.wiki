@@ -8,5 +8,5 @@
 # Command Line Tutorial
 
 - [Building the TMvec search database](https://github.com/flatironinstitute/deepblast/wiki/Building-the-TMvec-search-database)
-- Searching and aligning evolutionary divergent proteins
+- [Searching and aligning evolutionary divergent proteins](https://github.com/flatironinstitute/deepblast/wiki/Searching-proteins)
 
