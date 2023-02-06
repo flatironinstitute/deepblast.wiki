@@ -16,7 +16,7 @@ Then, assuming that you have a fasta file of proteins called `my_big_fat_databas
 
 ```bash
 tm_encode.py \
-    --input-fasta my_big_fat_database.fasta
+    --input-fasta my_big_fat_database.fasta \
     --tm-vec-model tm_vec_cath_model.ckpt \
     --tm-vec-config-path tm_vec_cath_model_params.json \
     --output my_big_fat_database
