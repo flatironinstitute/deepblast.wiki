@@ -18,3 +18,5 @@ These can also be downloaded using wget as follows
 wget https://users.flatironinstitute.org/thamamsy/public_www/swiss_large.npy
 wget https://users.flatironinstitute.org/thamamsy/public_www/swiss_large_metadata.npy
 ```
+
+The metadata contains information about protein annotation, and is not necessary for running the search command.
