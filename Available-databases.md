@@ -22,5 +22,3 @@ wget https://users.flatironinstitute.org/thamamsy/public_www/swiss_large_metadat
 wget https://users.flatironinstitute.org/thamamsy/public_www/swissprot_seq.fasta
 wget https://users.flatironinstitute.org/thamamsy/public_www/swissprot_seq.fai
 ```
-
-The metadata contains information about protein annotation, and is not necessary for running the search command.
