@@ -15,7 +15,7 @@ wget https://users.flatironinstitute.org/thamamsy/public_www/tm_vec_cath_model_p
 Then, assuming that you have a fasta file of proteins called `my_big_fat_database.fasta`, you can build your own database called `my_big_fat_database` with TMvec as follows
 
 ```bash
-tm_encode.py \
+tmvec-build-database  \
     --input-fasta my_big_fat_database.fasta \
     --tm-vec-model tm_vec_cath_model.ckpt \
     --tm-vec-config-path tm_vec_cath_model_params.json \
@@ -23,6 +23,14 @@ tm_encode.py \
 ```
 
 Once the database is built, you should see two files, `my_big_fat_database.meta` and `my_big_fat_database.db`.  These files can be used to scalable remote homology search.
+
+If you need to generate alignments, you'll also need to construct a fasta index, which can be done as follows
+
+```
+build-fasta-index \
+    --fasta bagel.fa \
+    --faidx bagel.fai
+```
 
 ## Important considerations
 
