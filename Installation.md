@@ -39,13 +39,13 @@ pip3 install faiss-gpu
 DeepBLAST uses Numba in order to compute alignments on the GPU.  As a result, Numba can be finicky regarding the GPU setup.
 Sometimes, it is sufficient to use the locally installed cudatoolkit.  If your compute cluster has it installed, it may be a matter of loading the modules.  The command that we used on our slurm cluster was `module load gcc cudnn cuda`, but this may vary depending on the cluster.
 
-If you are installing this on your local machine, you may need to rewire some paths, namely manually installing nvidia drivers and the cudatoolkit.  On Linux, the cuda-toolkit can be installed via
+If you are installing this on your local machine, you may need to rewire some paths, namely manually installing nvidia drivers and the cudatoolkit.  On Ubuntu, the cuda-toolkit can be installed via
 
 ```
 sudo apt-get install nvidia-cuda-toolkit
 ```
 However, this isn't enough, since Numba has default paths defined for searching for the cuda-toolkit, so you may need to override `CUDA_HOME`.
-For instance, on my machine, I ran
+For instance, on my Ubuntu machine, I ran
 
 ```
 export CUDA_HOME=/usr/local/cuda-11.3
