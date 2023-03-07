@@ -42,10 +42,12 @@ tmvec-search \
     --database-fasta bagel.fa \
     --database-faidx bagel.fai \
     --deepblast-model deepblast-l8.ckpt \
-    --device 'gpu' \
     --output-format alignment \
     --output alignments.txt
 ```
 
-In order to specify to output embeddings, just tack on the `--output-embeddings` option, and it will be saved in an npy file.
+In order to specify to output embeddings, just tack on the `--output-embeddings` option and specify the file name.  This will save the embeddings for each protein into an npy file.
 Opening numpy files will require the [numpy.load](https://numpy.org/doc/stable/reference/generated/numpy.load.html) function.
+
+# Other things to consider
+If you want to run these operations on a GPU, make sure to specify the `--device` flag (i.e. ` --device 'gpu'`). Also keep in mind that performing alignments is extremely resource intensive (i.e. 7 seconds for a pair of 300 aa sequences), so if you just want to identify remotely homologous proteins, you may want to avoid the alignment format. 
