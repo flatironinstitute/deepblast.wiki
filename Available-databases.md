@@ -22,3 +22,15 @@ wget https://users.flatironinstitute.org/thamamsy/public_www/swiss_large_metadat
 wget https://users.flatironinstitute.org/thamamsy/public_www/swissprot_seq.fasta
 wget https://users.flatironinstitute.org/thamamsy/public_www/swissprot_seq.fai
 ```
+
+The TM-vec CATH model can be downloaded as follows
+
+```bash
+wget https://users.flatironinstitute.org/thamamsy/public_www/tm_vec_cath_model.ckpt
+wget https://users.flatironinstitute.org/thamamsy/public_www/tm_vec_cath_model_params.json
+```
+
+The DeepBLAST model can be downloaded as follows
+```bash
+wget https://users.flatironinstitute.org/jmorton/public_www/deepblast-public-data/checkpoints/deepblast-l8.ckpt
+```
