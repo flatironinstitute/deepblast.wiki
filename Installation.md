@@ -22,16 +22,16 @@ You will then need to install faiss via `pip install faiss-cpu`
 Then, the latest versions of DeepBLAST and TMvec can be installed as follows.
 
 ```python
-pip install deepblast
 pip install tm-vec
 ```
 
 To install the development versions, run the following commands
 
 ```python
-pip install git+https://github.com/flatironinstitute/deepblast.git
 pip install git+https://github.com/tymor22/tm-vec.git
 ```
+
+Because `deepblast` is a dependency of `tm-vec`, installing `tm-vec` will automatically install `deepblast`.
 
 # GPU installation
 If you have a GPU available, you can take advantage of accelerated database building, search and alignment.
