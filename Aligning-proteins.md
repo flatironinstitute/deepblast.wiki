@@ -3,12 +3,15 @@ First, download the DeepBLAST pretrained model
 ```
 wget https://users.flatironinstitute.org/jmorton/public_www/deepblast-public-data/checkpoints/deepblast-l8.ckpt
 ```
-You'll also need to download the ProTrans model from huggingface
+
+It is recommended to download the ProTrans model from huggingface so that you have a local copy of it.
 
 ```
 git lfs install
 git clone https://huggingface.co/Rostlab/prot_t5_xl_uniref50
 ```
+
+If you run the command line version, this is not necessary since the Protrans model will be automatically downloaded by default.
 
 Once those two models are downloaded, you can load the DeepBLAST model as follows
 
