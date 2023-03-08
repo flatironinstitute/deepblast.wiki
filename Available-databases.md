@@ -30,6 +30,8 @@ wget https://users.flatironinstitute.org/thamamsy/public_www/tm_vec_cath_model.c
 wget https://users.flatironinstitute.org/thamamsy/public_www/tm_vec_cath_model_params.json
 ```
 
+See the [TM-vec README](https://github.com/tymor22/tm-vec) for a comprehensive list of available models
+
 The DeepBLAST model can be downloaded as follows
 ```bash
 wget https://users.flatironinstitute.org/jmorton/public_www/deepblast-public-data/checkpoints/deepblast-l8.ckpt
