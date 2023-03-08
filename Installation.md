@@ -51,5 +51,11 @@ For instance, on my Ubuntu machine, I ran
 export CUDA_HOME=/usr/local/cuda-11.3
 ```
 
+# Other notes
+
+We have only tested DeepBLAST / TM-vec on Linux machines, so there is no guarantee that it will work with Windows / Mac. 
+Furthermore, these models are large and will require >12GB of GPU memory (we've tested it with 24GB-80GB of RAM for training and inference).
+If you don't have these types of GPUs, you can still run DeepBLAST / TM-vec on the CPU, but expect a >10x increase in runtime.
+
 
  
