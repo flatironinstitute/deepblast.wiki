@@ -15,10 +15,9 @@ This will create a folder called `tmvec`, and all install scripts will be instal
 Once the virtualenv is created, you can activate your environment and install everything as follows.
 
 
-
 For more details on pytorch versions, see the [pytorch instructions](https://pytorch.org)
 
-If you don't have a GPU, make sure to instead install faiss via `pip install faiss-cpu`
+You will then need to install faiss via `pip install faiss-cpu`
 
 Then, the latest versions of DeepBLAST and TMvec can be installed as follows.
 
@@ -30,13 +29,15 @@ pip install git+https://github.com/tymor22/tm-vec.git
 # GPU installation
 If you have a GPU available, you can take advantage of accelerated database building, search and alignment.
 
-This can be done as follows
+This can be done as follows (with cuda=11.6)
 ```
 pip3 install torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/cu116
 pip3 install faiss-gpu
 ```
 
-DeepBLAST uses Numba in order to compute alignments on the GPU.  As a result, Numba can be finicky regarding the GPU setup.
+For more information on other cuda versions, see the [pytorch installation documentation](https://pytorch.org).
+
+DeepBLAST does use Numba in order to compute alignments on the GPU.  As a result, Numba can be finicky regarding the GPU setup.
 Sometimes, it is sufficient to use the locally installed cudatoolkit.  If your compute cluster has it installed, it may be a matter of loading the modules.  The command that we used on our slurm cluster was `module load gcc cudnn cuda`, but this may vary depending on the cluster.
 
 If you are installing this on your local machine, you may need to rewire some paths, namely manually installing nvidia drivers and the cudatoolkit.  On Ubuntu, the cuda-toolkit can be installed via
