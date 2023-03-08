@@ -8,7 +8,7 @@ You can create a new virtual environment via
 ```
 python3 -m venv tmvec
 ```
-This will create a folder called `tmvec`, and all install scripts will be installed there. The install script location can be placed anywhere on your system (sometimes useful on distributed systems).
+This will create a folder called `tmvec`, and all install scripts will be installed there. The install script location can be placed anywhere on your system (which is very useful on distributed systems). You can activate your environment via `source tmvec/bin/activate`
 
 # CPU installation
 
