@@ -1,6 +1,6 @@
 We recommend to use [virtualenv](https://docs.python.org/3/library/venv.html) when possible, especially when dealing distributed systems such as SLURM.
 
-# Virtual envrionment
+# Virtual environment
 
 So if you are using conda, make sure to exit your environment via `conda deactivate`. While you *could* install DeepBLAST / TMvec within a conda environment, we have run into problems when running distributed training, so use at your own risk.
 
