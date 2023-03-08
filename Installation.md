@@ -31,7 +31,7 @@ To install the development versions, run the following commands
 pip install git+https://github.com/tymor22/tm-vec.git
 ```
 
-Because `deepblast` is a dependency of `tm-vec`, installing `tm-vec` will automatically install `deepblast`.
+Because DeepBLAST is a dependency of TM-vec, installing TM-vec will automatically install DeepBLAST.
 
 # GPU installation
 If you have a GPU available, you can take advantage of accelerated database building, search and alignment.
@@ -41,6 +41,7 @@ This can be done as follows (with cuda=11.6)
 pip3 install torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/cu116
 pip3 install faiss-gpu
 ```
+Then DeepBLAST / TM-vec can both be installed via `pip install tm-vec`
 
 For more information on other cuda versions, see the [pytorch installation documentation](https://pytorch.org).
 
