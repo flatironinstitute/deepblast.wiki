@@ -23,7 +23,7 @@ Then, the latest versions of DeepBLAST and TMvec can be installed as follows.
 
 ```python
 pip install deepblast
-pip install tmvec
+pip install tm-vec
 ```
 
 To install the development versions, run the following commands
