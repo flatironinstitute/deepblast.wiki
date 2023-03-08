@@ -13,15 +13,16 @@ git clone https://huggingface.co/Rostlab/prot_t5_xl_uniref50
 
 If you run the command line version, this is not necessary since the Protrans model will be automatically downloaded by default.
 
-Once those two models are downloaded, you can load the DeepBLAST model as follows
+Once those two models are downloaded, you can load the DeepBLAST model.
+
+## GPU model loading
 
 ```python
 from deepblast.utils import load_model
-model = load_model("deepblast-l8.ckpt", "prot_t5_xl_uniref50")
+model = load_model("deepblast-l8.ckpt", "prot_t5_xl_uniref50").cuda()
 ```
 
-If you have a GPU, you may want to push the model to the GPU via `model = model.cuda()`
-If you are running a CPU version, make sure to run the following command instead.
+## CPU modeling loading
 
 
 ```python
@@ -29,6 +30,8 @@ model = load_model("deepblast-l8.ckpt", "prot_t5_xl_uniref50", device='cpu')
 ```
 
 As another note, the `load_model` function as an option to allow to specify what type of alignment you want to perform inference using the `alignment_mode` option.  You can either specify `needleman-wunch` for global alignment or `smith-waterman` for local alignment.
+
+## Visualizing alignments
 
 Once the model is loaded, we can test out DeepBLAST by structurally aligning two proteins using only their sequences
 
