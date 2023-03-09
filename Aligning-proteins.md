@@ -6,29 +6,31 @@ First, download the DeepBLAST pretrained model
 wget https://users.flatironinstitute.org/jmorton/public_www/deepblast-public-data/checkpoints/deepblast-pt-l8.ckpt
 ```
 
-It is recommended to download the ProTrans model from huggingface so that you have a local copy of it.
-
-```
-git lfs install
-git clone https://huggingface.co/Rostlab/prot_t5_xl_uniref50
-```
-
-If you run the command line version, this is not necessary since the Protrans model will be automatically downloaded by default.
-
 Once those two models are downloaded, you can load the DeepBLAST model.
 
 ## GPU model loading
 
 ```python
 from deepblast.utils import load_model
-model = load_model("deepblast-l8.ckpt", "prot_t5_xl_uniref50").cuda()
+model = load_model("deepblast-pt-l8.ckpt").cuda()
+```
+If you already have the protrans model downloaded, you can specify the path directly. This is beneficial if you are going to run TM-vec multiple times.  You can download protrans as follows (assuming you have git-lfs already installed)
+
+```
+git lfs install
+git clone https://huggingface.co/Rostlab/prot_t5_xl_uniref50
+```
+
+If you have the protrans model in the same directory as the deepblast model, you can run
+```
+model = load_model("deepblast-pt-l8.ckpt", "prot_t5_xl_uniref50").cuda()
 ```
 
 ## CPU modeling loading
 
 
 ```python
-model = load_model("deepblast-l8.ckpt", "prot_t5_xl_uniref50", device='cpu')
+model = load_model("deepblast-pt-l8.ckpt", device='cpu')
 ```
 
 As another note, the `load_model` function as an option to allow to specify what type of alignment you want to perform inference using the `alignment_mode` option.  You can either specify `needleman-wunch` for global alignment or `smith-waterman` for local alignment.
