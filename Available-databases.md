@@ -34,5 +34,5 @@ See the [TM-vec README](https://github.com/tymor22/tm-vec) for a comprehensive l
 
 The DeepBLAST model can be downloaded as follows
 ```bash
-wget https://users.flatironinstitute.org/jmorton/public_www/deepblast-public-data/checkpoints/deepblast-l8.ckpt
+wget https://users.flatironinstitute.org/jmorton/public_www/deepblast-public-data/checkpoints/deepblast-pt-l8.ckpt
 ```
