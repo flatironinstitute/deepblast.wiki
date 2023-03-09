@@ -1,7 +1,5 @@
 In order to be able to perform structural similarity search, a protein search database needs to be constructed.
-In this tutorial, we will show how one can construct a queryable protein sequence database.  
-Before reading this tutorial, keep in mind that we have prebuilt databases on CATHS100 and SwissProt already available.
-So if you just want to search against those databases, you don't need to rebuild the database.
+In this tutorial, we will show how one can construct a queryable protein sequence database.   Before reading this tutorial, keep in mind that we have prebuilt databases on CATHS100 and SwissProt already available. So if you just want to search against those databases, you don't need to rebuild the database.
 
 But if you *do* want to build your own custom database, then keep reading.
 
