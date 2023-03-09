@@ -13,14 +13,15 @@ wget https://users.flatironinstitute.org/thamamsy/public_www/tm_vec_cath_model_p
 Then, assuming that you have a fasta file of proteins called `my_big_fat_database.fasta`, you can build your own database called `my_big_fat_database` with TMvec as follows
 
 ```bash
-tmvec-build-database  \
-    --input-fasta my_big_fat_database.fasta \
+tmvec-build-database \
+    --input-fasta bagel.fa \
     --tm-vec-model tm_vec_cath_model.ckpt \
     --tm-vec-config-path tm_vec_cath_model_params.json \
-    --output my_big_fat_database
+    --device 'gpu' \
+    --output bagel_database
 ```
 
-Once the database is built, you should see two files, `my_big_fat_database.meta` and `my_big_fat_database.db`.  These files can be used to scalable remote homology search.
+Specifying the GPU flag will speed up the encoding step.  This can only be run if you have followed the [GPU install instructions](https://github.com/flatironinstitute/deepblast/wiki/Installation#gpu-installation). Once the database is built, you should see two files, `my_big_fat_database.meta` and `my_big_fat_database.db`.  These files can be used to scalable remote homology search.
 
 If you need to generate alignments, you'll also need to construct a fasta index.  The fasta index allows for fasta sequences to be directly queried by name from a fasta file.  This index can be done as follows
 
