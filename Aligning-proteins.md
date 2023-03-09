@@ -3,7 +3,7 @@
 First, download the DeepBLAST pretrained model
 
 ```
-wget https://users.flatironinstitute.org/jmorton/public_www/deepblast-public-data/checkpoints/deepblast-l8.ckpt
+wget https://users.flatironinstitute.org/jmorton/public_www/deepblast-public-data/checkpoints/deepblast-pt-l8.ckpt
 ```
 
 It is recommended to download the ProTrans model from huggingface so that you have a local copy of it.
