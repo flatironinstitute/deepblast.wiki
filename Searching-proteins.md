@@ -90,6 +90,8 @@ Gassericin  MKNFNTLSFETLANIVGGRNNLAANIGGVGGATVAGWALGNAVCGPACGFVGAHYVPIAWAGVTAATG
 Gassericin  MKNFNTLSFETLANIVGGRNNLAANIGGVGGATVAGWALGNAVCGPACGFVGAHYVPIAWAGVTAATGGFGKIRK
 ```
 
+Because we are DeepBLASTing `bagel.fa` against itself, most of the proteins will align against themselves (see [Other things to consider](https://github.com/flatironinstitute/deepblast/wiki/Searching-proteins#other-things-to-consider) for more discussion).
+
 One thing to note about these alignments is that if two proteins are too dissimilar, then DeepBLAST will not return an alignment. As a result, TM-vec and DeepBLAST will not always agree, it won't be uncommon to have hits from TM-vec that have no DeepBLAST alignments.  This is especially the case when the TM-score is slow (around 0.5), DeepBLAST will likely not report any alignments.
 
 # Other things to consider
