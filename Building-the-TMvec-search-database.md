@@ -24,7 +24,7 @@ tmvec-build-database  \
 
 Once the database is built, you should see two files, `my_big_fat_database.meta` and `my_big_fat_database.db`.  These files can be used to scalable remote homology search.
 
-If you need to generate alignments, you'll also need to construct a fasta index, which can be done as follows
+If you need to generate alignments, you'll also need to construct a fasta index.  The fasta index allows for fasta sequences to be directly queried by name from a fasta file.  This index can be done as follows
 
 ```
 build-fasta-index \
