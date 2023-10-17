@@ -3,7 +3,7 @@
 First, download the DeepBLAST pretrained model
 
 ```
-wget https://users.flatironinstitute.org/jmorton/public_www/deepblast-public-data/checkpoints/deepblast-l8.ckpt
+wget https://users.flatironinstitute.org/jmorton/public_www/deepblast-public-data/checkpoints/deepblast-v3.ckpt
 ```
 
 Once those two models are downloaded, you can load the DeepBLAST model.
@@ -22,15 +22,15 @@ git clone https://huggingface.co/Rostlab/prot_t5_xl_uniref50
 ```
 
 If you have the protrans model in the same directory as the deepblast model, you can run
-```
-model = load_model("deepblast-l8.ckpt", "prot_t5_xl_uniref50").cuda()
+```python
+model = load_model("deepblast-v3.ckpt", "prot_t5_xl_uniref50").cuda()
 ```
 
 ## CPU modeling loading
 
 
 ```python
-model = load_model("deepblast-l8.ckpt", device='cpu')
+model = load_model("deepblast-v3.ckpt", device='cpu')
 ```
 
 As another note, the `load_model` function as an option to allow to specify what type of alignment you want to perform inference using the `alignment_mode` option.  You can either specify `needleman-wunsch` for global alignment or `smith-waterman` for local alignment.
