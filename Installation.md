@@ -38,7 +38,9 @@ If you have a GPU available, you can take advantage of accelerated database buil
 
 This can be done as follows (with cuda=11.6)
 ```
-pip3 install torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/cu116
+# can change the URL below to reflect your cuda toolkit version (cu118 for cuda 11.8, cu121 for cuda 12.1)
+# Don't supply a number greater than your cuda toolkit version though
+pip3 install torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/cu118
 pip3 install faiss-gpu
 ```
 Then DeepBLAST / TM-vec can both be installed via `pip install tm-vec`
