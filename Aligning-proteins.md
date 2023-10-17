@@ -3,7 +3,7 @@
 First, download the DeepBLAST pretrained model
 
 ```
-wget https://users.flatironinstitute.org/jmorton/public_www/deepblast-public-data/checkpoints/deepblast-pt-l8.ckpt
+wget https://users.flatironinstitute.org/jmorton/public_www/deepblast-public-data/checkpoints/deepblast-l8.ckpt
 ```
 
 Once those two models are downloaded, you can load the DeepBLAST model.
@@ -12,7 +12,7 @@ Once those two models are downloaded, you can load the DeepBLAST model.
 
 ```python
 from deepblast.utils import load_model
-model = load_model("deepblast-pt-l8.ckpt").cuda()
+model = load_model("deepblast-l8.ckpt").cuda()
 ```
 If you already have the protrans model downloaded, you can specify the path directly. This is beneficial if you are going to run TM-vec multiple times.  You can download protrans as follows (assuming you have git-lfs already installed)
 
@@ -23,7 +23,7 @@ git clone https://huggingface.co/Rostlab/prot_t5_xl_uniref50
 
 If you have the protrans model in the same directory as the deepblast model, you can run
 ```
-model = load_model("deepblast-pt-l8.ckpt", "prot_t5_xl_uniref50").cuda()
+model = load_model("deepblast-l8.ckpt", "prot_t5_xl_uniref50").cuda()
 ```
 
 ## CPU modeling loading
