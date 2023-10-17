@@ -30,7 +30,7 @@ model = load_model("deepblast-l8.ckpt", "prot_t5_xl_uniref50").cuda()
 
 
 ```python
-model = load_model("deepblast-pt-l8.ckpt", device='cpu')
+model = load_model("deepblast-l8.ckpt", device='cpu')
 ```
 
 As another note, the `load_model` function as an option to allow to specify what type of alignment you want to perform inference using the `alignment_mode` option.  You can either specify `needleman-wunsch` for global alignment or `smith-waterman` for local alignment.
