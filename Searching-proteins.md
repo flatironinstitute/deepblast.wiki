@@ -17,7 +17,6 @@ tmvec-search \
     --database bagel_database/db.npy \
     --metadata bagel_database/meta.npy \
     --database-fasta bagel.fa \
-    --database-faidx bagel.fai \
     --device 'gpu' \
     --output-format tabular \
     --output tabular.txt \
