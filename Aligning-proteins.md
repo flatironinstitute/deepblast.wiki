@@ -1,10 +1,7 @@
 ## Downloading modeling
 
-First, download the DeepBLAST pretrained model
+First, download the DeepBLAST pretrained model from https://figshare.com/s/e414d6a52fd471d86d69
 
-```
-wget https://users.flatironinstitute.org/jmorton/public_www/deepblast-public-data/checkpoints/deepblast-v3.ckpt
-```
 
 Once those two models are downloaded, you can load the DeepBLAST model.
 
