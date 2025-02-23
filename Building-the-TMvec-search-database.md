@@ -3,12 +3,7 @@ In this tutorial, we will show how one can construct a queryable protein sequenc
 
 But if you *do* want to build your own custom database, then keep reading.
 
-You first want to make sure that you have the tm-vec models downloaded
-
-```
-wget https://users.flatironinstitute.org/thamamsy/public_www/tm_vec_cath_model.ckpt
-wget https://users.flatironinstitute.org/thamamsy/public_www/tm_vec_cath_model_params.json
-```
+You first want to make sure that you have the tm-vec models downloaded. See the figshare link https://figshare.com/s/e414d6a52fd471d86d69
 
 Then, assuming that you have a fasta file of proteins called `my_big_fat_database.fasta`, you can build your own database called `my_big_fat_database` with TMvec as follows
 
